@@ -1,7 +1,9 @@
 package ru.oxyra.teleportation;
 
 import org.bukkit.plugin.java.JavaPlugin;
+import ru.oxyra.teleportation.command.HomeCommand;
 import ru.oxyra.teleportation.command.RtpCommand;
+import ru.oxyra.teleportation.command.SetHomeCommand;
 import ru.oxyra.teleportation.service.ConfigService;
 
 public final class OxyraTeleportationPlugin extends JavaPlugin {
@@ -15,6 +17,8 @@ public final class OxyraTeleportationPlugin extends JavaPlugin {
     @Override
     public void onEnable() {
         configService.initialize();
+        registerCommand("sethome", new SetHomeCommand(configService));
+        registerCommand("home", new HomeCommand(configService));
         registerCommand("rtp", new RtpCommand(configService.getConfig()));
         getLogger().info("[OxyraTeleportationPlugin] Enabled");
     }
