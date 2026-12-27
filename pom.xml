@@ -6,7 +6,7 @@
 
     <groupId>ru.oxyra</groupId>
     <artifactId>oxyra-teleportation-plugin</artifactId>
-    <version>26.2-0.1.0</version>
+    <version>26.2-0.2.0</version>
     <packaging>jar</packaging>
 
     <name>oxyra-teleportation-plugin</name>
