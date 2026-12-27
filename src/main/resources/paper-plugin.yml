@@ -2,5 +2,5 @@ name: oxyra-teleportation-plugin
 version: '${version}'
 
 main: ru.oxyra.teleportation.OxyraTeleportationPlugin
-api-version: '26.4'
+api-version: '26.2'
 load: POSTWORLD

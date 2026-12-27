@@ -6,7 +6,7 @@
 
     <groupId>ru.oxyra</groupId>
     <artifactId>oxyra-teleportation-plugin</artifactId>
-    <version>26.4-0.0.1</version>
+    <version>26.2-0.1.0</version>
     <packaging>jar</packaging>
 
     <name>oxyra-teleportation-plugin</name>
@@ -47,7 +47,7 @@
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <version>26.4.1.build.92-beta</version>
+            <version>26.2.build.135-stable</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
