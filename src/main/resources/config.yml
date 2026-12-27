@@ -3,3 +3,5 @@ rtp:
   radius: 10000
   # Per-player cooldown after a successful teleport. Set to 0 to disable.
   cooldown-seconds: 30
+  # Maximum number of random X/Z pairs checked per command.
+  max-attempts: 5
