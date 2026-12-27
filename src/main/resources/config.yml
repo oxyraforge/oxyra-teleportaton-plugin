@@ -1,0 +1,5 @@
+rtp:
+  # Maximum distance from zero on each axis (X and Z), in blocks.
+  radius: 10000
+  # Per-player cooldown after a successful teleport. Set to 0 to disable.
+  cooldown-seconds: 30
